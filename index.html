@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEase E-Commerce</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="images/logo.png" alt="Logo">
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#products">Products</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<input
+type="text"
+id="search"
+placeholder="Search Products..."
+onkeyup="searchProducts()">
+
+<button id="theme-btn" onclick="toggleTheme()">
+🌙
+</button>
+
+<div class="cart">
+<i class="fas fa-shopping-cart"></i>
+<span id="cart-count">0</span>
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Discover Amazing Products</h1>
+
+<p>
+Best Deals • Best Prices • Fast Delivery
+</p>
+
+<button onclick="scrollToProducts()">
+Shop Now
+</button>
+
+</div>
+
+</section>
+
+<section id="products" class="products">
+
+<h2>Featured Products</h2>
+
+<div class="filter-buttons">
+
+<button onclick="filterProducts('all')">
+All
+</button>
+
+<button onclick="filterProducts('electronics')">
+Electronics
+</button>
+
+<button onclick="filterProducts('fashion')">
+Fashion
+</button>
+
+</div>
+
+<div class="product-grid">
+
+    <!-- Dresses -->
+    <div class="product-card fashion">
+        <img src="images/dress1.jpg" alt="Floral Dress">
+        <h3>Floral Dress</h3>
+        <p class="price">₹2499</p>
+        <button onclick="addToCart(2499)">Add to Cart</button>
+    </div>
+
+    <div class="product-card fashion">
+        <img src="images/dress2.jpg" alt="Casual Dress">
+        <h3>Casual Dress</h3>
+        <p class="price">₹1999</p>
+        <button onclick="addToCart(1999)">Add to Cart</button>
+    </div>
+
+    <div class="product-card fashion">
+        <img src="images/dress3.jpg" alt="Summer Dress">
+        <h3>Summer Dress</h3>
+        <p class="price">₹2299</p>
+        <button onclick="addToCart(2299)">Add to Cart</button>
+    </div>
+
+    <div class="product-card fashion">
+        <img src="images/dress4.jpg" alt="Maxi Dress">
+        <h3>Maxi Dress</h3>
+        <p class="price">₹2999</p>
+        <button onclick="addToCart(2999)">Add to Cart</button>
+    </div>
+
+    <!-- Party Wear Dresses -->
+    <div class="product-card fashion">
+        <img src="images/party1.jpg" alt="Party Wear Gown">
+        <h3>Party Wear Gown</h3>
+        <p class="price">₹3999</p>
+        <button onclick="addToCart(3999)">Add to Cart</button>
+    </div>
+
+    <div class="product-card fashion">
+        <img src="images/party2.jpg" alt="Evening Dress">
+        <h3>Evening Dress</h3>
+        <p class="price">₹4499</p>
+        <button onclick="addToCart(4499)">Add to Cart</button>
+    </div>
+
+    <div class="product-card fashion">
+        <img src="images/party3.jpg" alt="Designer Party Dress">
+        <h3>Designer Party Dress</h3>
+        <p class="price">₹5499</p>
+        <button onclick="addToCart(5499)">Add to Cart</button>
+    </div>
+
+    <!-- Jeans -->
+    <div class="product-card fashion">
+        <img src="images/jeans1.jpg" alt="Blue Jeans">
+        <h3>Blue Jeans</h3>
+        <p class="price">₹1999</p>
+        <button onclick="addToCart(1999)">Add to Cart</button>
+    </div>
+
+    <div class="product-card fashion">
+        <img src="images/jeans2.jpg" alt="Skinny Jeans">
+        <h3>Skinny Jeans</h3>
+        <p class="price">₹2199</p>
+        <button onclick="addToCart(2199)">Add to Cart</button>
+    </div>
+
+    <div class="product-card fashion">
+        <img src="images/jeans3.jpg" alt="Wide Leg Jeans">
+        <h3>Wide Leg Jeans</h3>
+        <p class="price">₹2499</p>
+        <button onclick="addToCart(2499)">Add to Cart</button>
+    </div>
+
+    <!-- Shoes -->
+    <div class="product-card fashion">
+        <img src="images/shoes1.jpg" alt="Running Shoes">
+        <h3>Running Shoes</h3>
+        <p class="price">₹1999</p>
+        <button onclick="addToCart(1999)">Add to Cart</button>
+    </div>
+
+    <div class="product-card fashion">
+        <img src="images/shoes2.jpg" alt="Sports Shoes">
+        <h3>Sports Shoes</h3>
+        <p class="price">₹2499</p>
+        <button onclick="addToCart(2499)">Add to Cart</button>
+    </div>
+
+    <!-- Phones -->
+    <div class="product-card electronics">
+        <img src="images/phone1.jpg" alt="iPhone 15">
+        <h3>iPhone 15</h3>
+        <p class="price">₹69999</p>
+        <button onclick="addToCart(69999)">Add to Cart</button>
+    </div>
+
+    <div class="product-card electronics">
+        <img src="images/phone2.jpg" alt="Samsung Galaxy">
+        <h3>Samsung Galaxy</h3>
+        <p class="price">₹45999</p>
+        <button onclick="addToCart(45999)">Add to Cart</button>
+    </div>
+
+    <div class="product-card electronics">
+        <img src="images/phone3.jpg" alt="OnePlus Phone">
+        <h3>OnePlus Phone</h3>
+        <p class="price">₹34999</p>
+        <button onclick="addToCart(34999)">Add to Cart</button>
+    </div>
+
+</div>
+
+<div class="product-card electronics">
+
+<img src="images/phone.jpg">
+
+<h3>Smartphone</h3>
+
+<p class="price">₹14999</p>
+
+<button onclick="addToCart(14999)">
+Add to Cart
+</button>
+
+</div>
+
+<div class="product-card electronics">
+
+<img src="images/headphones.jpg">
+
+<h3>Headphones</h3>
+
+<p class="price">₹2499</p>
+
+<button onclick="addToCart(2499)">
+Add to Cart
+</button>
+
+</div>
+
+<div class="product-card fashion">
+
+<img src="images/watch.jpg">
+
+<h3>Smart Watch</h3>
+
+<p class="price">₹3999</p>
+
+<button onclick="addToCart(3999)">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cart-section">
+
+<h2>Shopping Cart</h2>
+
+<p>Total Items : <span id="items">0</span></p>
+
+<p>Total Price : ₹<span id="total-price">0</span></p>
+
+<button id="clear-cart" onclick="clearCart()">
+Clear Cart
+</button>
+
+</section>
+<section class="buy-section">
+
+    <h2>Ready To Purchase?</h2>
+
+    <p>Get your favorite products at the best prices.</p>
+
+    <button class="main-buy-btn" onclick="buyAll()">
+        BUY NOW
+    </button>
+
+</section>
+
+<footer id="contact">
+
+<h2>Customer Support</h2>
+
+<div class="contact-container">
+
+<div>
+<h3>Email</h3>
+<p>support@shopease.com</p>
+</div>
+
+<div>
+<h3>Phone</h3>
+<p>+91 9876543210</p>
+</div>
+
+<div>
+<h3>Address</h3>
+<p>Pune, Maharashtra</p>
+</div>
+
+</div>
+
+<p class="copyright">
+© 2026 ShopEase. All Rights Reserved.
+</p>
+<section class="checkout">
+
+<h2>Ready To Purchase?</h2>
+
+<p>Secure and Fast Checkout</p>
+
+<button class="checkout-btn"
+onclick="checkout()">
+Proceed To Checkout
+</button>
+
+</section>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
